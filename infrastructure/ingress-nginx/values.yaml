@@ -4,3 +4,4 @@ controller:
     type: LoadBalancer
   config:
     strict-validate-path-type: "false"
+    use-http2: "false"
