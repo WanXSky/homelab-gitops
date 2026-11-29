@@ -3,6 +3,7 @@ kind: Kustomization
 resources:
   - ../../../templates/node-api/base/
   - ./image-updater.yaml
+  - ./hpa.yaml
 namespace: production
 namePrefix: base-api-
 images:
