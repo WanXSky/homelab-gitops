@@ -5,3 +5,7 @@ controller:
   config:
     strict-validate-path-type: "false"
     use-http2: "false"
+    use-forwarded-headers: "true"
+    forwarded-for-header: "CF-Connecting-IP"
+    enable-real-ip: "true"
+    proxy-real-ip-cidr: "10.42.0.0/16"
