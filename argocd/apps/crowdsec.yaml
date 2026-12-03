@@ -17,7 +17,7 @@ spec:
     - repoURL: https://github.com/wanxsky/homelab-gitops
       targetRevision: "main"
       ref: values 
-  destinantion:
+  destination:
     server: https://kubernetes.default.svc
     namespace: crowdsec
   syncPolicy:
