@@ -1,0 +1,18 @@
+grafana:
+  persistence:
+    enabled: true
+    size: 2Gi
+prometheus:
+  prometheusSpec:
+    retention: 7d
+    # biar ServiceMonitor dari namespace lain (ingress, crowdsec) ikut kebaca
+    serviceMonitorSelectorNilUsesHelmValues: false
+    podMonitorSelectorNilUsesHelmValues: false
+    resources:
+      requests: { cpu: 200m, memory: 512Mi }
+      limits: { memory: 1Gi }
+# k3s nggak expose komponen ini, matiin biar nggak error
+kubeEtcd: { enabled: false }
+kubeControllerManager: { enabled: false }
+kubeScheduler: { enabled: false }
+kubeProxy: { enabled: false }

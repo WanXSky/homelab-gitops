@@ -7,3 +7,13 @@ agent:
   env:
     - name: COLLECTIONS
       value: "crowdsecurity/nginx crowdsecurity/base-http-scenarios crowdsecurity/http-dos"
+  metrics:
+    enabled: true
+    serviceMonitor:
+      enabled: true 
+
+lapi:
+  metrics:
+    enabled: true 
+    serviceMonitor:
+      enabled: true

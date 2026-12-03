@@ -9,3 +9,7 @@ controller:
     forwarded-for-header: "CF-Connecting-IP"
     enable-real-ip: "true"
     proxy-real-ip-cidr: "10.42.0.0/16"
+  metrics:
+    enabled: true
+    serviceMonitor:
+      enabled: true
